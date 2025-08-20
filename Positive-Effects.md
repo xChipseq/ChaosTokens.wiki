@@ -1,5 +1,5 @@
 > [!Note]
-> All effects are **temporary** and are **removed after the meeting**!
+> All effects are **temporary** and **removed after the meeting**!
 
 ### Defense
 You gain a temporary shield. You are protected from attacks and guesses.
