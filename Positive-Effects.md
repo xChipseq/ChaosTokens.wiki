@@ -33,3 +33,9 @@ Your vision is increased.
 
 ### Invisible
 You become invisible after standing still.
+
+### One-Time-Use Kill
+You gain a temporary kill button, which can kill anyone with no consequences. The button is gone after use.
+
+### Budget Assassin
+You are able to guess one player's role during the next meeting.
